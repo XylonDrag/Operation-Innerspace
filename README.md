@@ -14,7 +14,7 @@ Download `Operation_Inner_Space_Offline_v30.apk` from the release and install it
 
 - Website: https://xylondrag.github.io/Operation-Innerspace-Website/
 - YouTube playlist: https://www.youtube.com/playlist?list=PLIYHkrnFS-fA
-- Discord: see the website for the invite link
+- Discord: https://discord.gg/3PVjB6qw9M
 
 ## Screenshots
 
